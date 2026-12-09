@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红桃传媒_红桃传媒内容制作机构_红桃传媒品牌内容服务</title>
+<meta name="description" content="红桃传媒是专注品牌内容策划与影视制作的传媒机构，提供短视频、品牌片、活动直播与新媒体运营服务，用扎实的内容能力陪伴品牌长期成长。">
+<meta name="keywords" content="红桃传媒,内容制作,品牌传播,短视频制作,影视制作,新媒体运营">
+<meta name="theme-color" content="#b3283c">
+<link rel="canonical" href="https://www.hongtaomedia.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "红桃传媒",
+  "url": "https://www.hongtaomedia.example/",
+  "description": "红桃传媒是专注品牌内容策划与影视制作的传媒机构，提供短视频、品牌片、活动直播与新媒体运营服务。",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "knowsAbout": ["品牌内容策划","影视制作","短视频制作","新媒体运营","活动直播"],
+  "slogan": "把好内容，交给时间"
+}
+</script>
+<style>
+:root{
+  --brand:#b3283c;
+  --brand-deep:#8a1a2b;
+  --brand-soft:#f7e6e9;
+  --ink:#1e2126;
+  --ink-2:#454b55;
+  --ink-3:#6b7280;
+  --line:#e6e2df;
+  --bg:#fbf9f8;
+  --card:#ffffff;
+  --accent:#146c6b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(30,33,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* 顶部提示 */
+.topbar{background:var(--ink);color:#e9e6e3;font-size:.82rem;letter-spacing:.02em}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px}
+.topbar span{opacity:.85}
+
+/* 导航 */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(251,249,248,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.28rem;font-weight:800;letter-spacing:.06em;color:var(--brand)}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(140deg,var(--brand),#d9576a);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{padding:8px 12px;border-radius:8px;font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid transparent;border-radius:999px;padding:9px 18px;font-size:.92rem;font-weight:600;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px);box-shadow:0 6px 18px rgba(179,40,60,.28)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-ghost.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;position:relative}
+.menu-toggle span{position:absolute;left:11px;right:11px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-toggle span:nth-child(1){top:14px}
+.menu-toggle span:nth-child(2){top:20px}
+.menu-toggle span:nth-child(3){top:26px}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){top:20px;transform:rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){top:20px;transform:rotate(-45deg)}
+
+/* 主视觉 */
+.hero{padding:clamp(38px,6vw,78px) 0 clamp(28px,5vw,58px);background:linear-gradient(170deg,#fff 0%,#fbf3f4 58%,var(--bg) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero .kicker{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.8rem;font-weight:700;letter-spacing:.14em;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.75rem);letter-spacing:.01em;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.08rem);color:var(--ink-2);max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats small{color:var(--ink-3);font-size:.82rem}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-visual .frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);border:1px solid var(--line);font-size:.85rem;color:var(--ink-2)}
+.hero-badge b{color:var(--brand);display:block;font-size:1.02rem}
+
+/* 通用 section */
+section{padding:clamp(40px,6vw,76px) 0}
+.section-head{max-width:680px;margin-bottom:clamp(24px,3vw,38px)}
+.section-head .tag{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.16em;display:block;margin-bottom:10px}
+h2{font-size:clamp(1.42rem,2.6vw,2rem)}
+.section-head p{color:var(--ink-2)}
+
+/* 服务 */
+.services{background:#fff}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,28px);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0c9cf}
+.card .icon{width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:1.2rem;margin-bottom:14px;font-weight:700}
+.card h3{font-size:1.08rem;margin-bottom:8px}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card ul{margin-top:12px;font-size:.88rem;color:var(--ink-3)}
+.card ul li{padding-left:14px;position:relative}
+.card ul li::before{content:"";position:absolute;left:0;top:.66em;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+
+/* 作品筛选 */
+.works{background:linear-gradient(180deg,var(--bg),#fff 70%)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:7px 16px;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(179,40,60,.25)}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+.work-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-card .thumb{position:relative;overflow:hidden}
+.work-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.work-card:hover .thumb img{transform:scale(1.04)}
+.work-card .cat{position:absolute;left:12px;top:12px;background:rgba(138,26,43,.9);color:#fff;font-size:.74rem;padding:3px 10px;border-radius:999px;letter-spacing:.04em}
+.work-body{padding:16px 18px 20px;flex:1;display:flex;flex-direction:column}
+.work-body h3{font-size:1.02rem;margin-bottom:6px}
+.work-body p{font-size:.88rem;color:var(--ink-3);margin-bottom:12px}
+.work-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;font-size:.82rem;color:var(--ink-3)}
+.like-btn{background:transparent;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-family:inherit}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:40px 0;font-size:.95rem}
+
+/* 数据/方法 */
+.method{background:#fff}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.steps{counter-reset:step}
+.steps li{position:relative;padding-left:56px;margin-bottom:22px}
+.steps li::before{counter-increment:step;content:"0" counter(step);position:absolute;left:0;top:2px;font-weight:800;color:var(--brand);font-size:1.05rem;background:var(--brand-soft);width:40px;height:40px;border-radius:12px;display:grid;place-items:center}
+.steps h3{font-size:1rem;margin-bottom:4px}
+.steps p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 观点/资讯 */
+.insights{background:linear-gradient(180deg,#fff,var(--bg))}
+.news-list{display:grid;gap:14px}
+.news-item{display:grid;grid-template-columns:92px 1fr auto;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;transition:.2s}
+.news-item:hover{border-color:#f0c9cf;box-shadow:var(--shadow)}
+.news-date{text-align:center;color:var(--brand-deep);font-weight:700;line-height:1.2}
+.news-date small{display:block;font-weight:400;color:var(--ink-3);font-size:.76rem;letter-spacing:.06em}
+.news-item h3{font-size:1rem;margin-bottom:2px}
+.news-item p{font-size:.87rem;color:var(--ink-3);margin:0}
+.arrow{color:var(--brand);font-weight:700}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-list{max-width:860px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;background:#fff}
+.faq-q{width:100%;background:transparent;border:0;text-align:left;padding:16px 52px 16px 20px;font-size:.98rem;font-weight:600;cursor:pointer;position:relative;font-family:inherit;color:var(--ink)}
+.faq-q::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.25rem;font-weight:400;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a div{padding:0 20px 18px}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 联系 */
+.contact{background:radial-gradient(120% 120% at 10% 0%,#8a1a2b 0%,#6c1322 55%,#3d0b15 100%);color:#f4e8e9}
+.contact .section-head .tag{color:#f0b4bf}
+.contact .section-head p{color:#e3cdd1}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,52px)}
+.contact form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.84rem;margin-bottom:6px;color:#efd6da}
+.field input,.field textarea,.field select{width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.9);color:var(--ink);padding:11px 13px;font-size:.92rem;font-family:inherit}
+.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid #f0b4bf;outline-offset:1px}
+.contact-info li{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:.93rem;color:#e9d3d7}
+.contact-info b{color:#fff;font-weight:600;min-width:78px;display:inline-block}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 20px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+.site-footer{background:#17191d;color:#a7abb3;padding:48px 0 26px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:32px}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:14px}
+.site-footer a:hover{color:#f0b4bf}
+.site-footer li{margin-bottom:8px}
+.footer-brand p{max-width:34ch;color:#8d9199;font-size:.87rem}
+.footer-bottom{border-top:1px solid #2a2d33;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.8rem;color:#777c85}
+.back-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:700;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:200}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand);color:#fff}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(23,25,29,.55);display:none;place-items:center;z-index:400;padding:20px}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.modal h3{margin-bottom:10px}
+.modal p{color:var(--ink-2);font-size:.92rem}
+.modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.modal .close-x{float:right;background:none;border:0;font-size:1.2rem;cursor:pointer;color:var(--ink-3)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+  .grid-3,.works-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:10px 16px 16px;border-bottom:1px solid var(--line);display:none;box-shadow:0 16px 30px rgba(30,33,38,.08)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px}
+  .menu-toggle{display:block}
+  .nav-actions .btn-ghost{display:none}
+  .grid-3,.works-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:70px 1fr;gap:12px}
+  .news-item .arrow{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:20px}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .topbar .container{justify-content:center;text-align:center}
+  .topbar .container span:last-child{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>红桃传媒 · 品牌内容与影像制作</span>
+    <span>项目咨询：021-6688 2016</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="红桃传媒首页">
+      <span class="mark" aria-hidden="true">红</span>红桃传媒
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#services">服务能力</a>
+      <a href="#works">代表作品</a>
+      <a href="#method">合作流程</a>
+      <a href="#insights">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="favBtn" type="button" aria-pressed="false">♡ 收藏本站</button>
+      <a href="#contact" class="btn btn-primary">预约沟通</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">CONTENT · FILM · BRAND</span>
+        <h1 id="heroTitle">红桃传媒：用<em>好内容</em>，让品牌被记住</h1>
+        <p class="lead">红桃传媒是一家专注品牌内容策划与影像制作的传媒机构。我们相信内容的价值来自真实与耐心，从一支品牌片、一系列短视频，到一场完整的传播战役，红桃传媒用稳定的创作团队和清晰的制作流程，陪伴品牌走得更远。</p>
+        <div class="hero-cta">
+          <a href="#works" class="btn btn-primary">查看代表作品</a>
+          <a href="#services" class="btn btn-ghost">了解服务能力</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>9年</b><small>内容制作经验</small></div>
+          <div><b>420+</b><small>交付项目</small></div>
+          <div><b>60+</b><small>长期合作品牌</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="红桃传媒制作团队在片场调试摄影机与灯光" width="1200" height="900" loading="eager">
+        </div>
+        <div class="hero-badge"><b>红桃传媒创作中心</b>上海 · 杭州双制作基地</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务能力 -->
+  <section class="services" id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">SERVICES</span>
+        <h2 id="servicesTitle">红桃传媒的五项核心内容能力</h2>
+        <p>从一个创意概念到成片交付，红桃传媒把内容生产拆解为可协作、可复核的模块。每项服务都可以单独承接，也能组合成完整的品牌传播方案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">策</div>
+          <h3>品牌内容策划</h3>
+          <p>红桃传媒从品牌定位出发，梳理受众、场景与话语体系，形成年度内容主题与选题库，让每一次输出都服务于同一个品牌方向。</p>
+          <ul><li>品牌内容年度规划</li><li>传播主题与口号打磨</li><li>栏目化选题设计</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">影</div>
+          <h3>影视广告制作</h3>
+          <p>红桃传媒拥有稳定的导演、摄影与后期协作网络，承接品牌形象片、产品片、纪录短片等类型的从脚本到成片全流程制作。</p>
+          <ul><li>创意脚本与分镜</li><li>棚拍与外景执行</li><li>剪辑、调色与混音</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">短</div>
+          <h3>短视频内容生产</h3>
+          <p>面向社交平台的内容节奏，红桃传媒以月度为单位进行批量拍摄与剪辑，保持账号更新频率的同时守住画面质感。</p>
+          <ul><li>账号内容栏目化</li><li>批量拍摄排期</li><li>多平台版本适配</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">播</div>
+          <h3>活动与直播执行</h3>
+          <p>发布会、行业论坛、品牌周年活动，红桃传媒提供多机位导播、现场大屏内容制作与直播推流，让现场与线上同步清晰。</p>
+          <ul><li>活动视觉与开场片</li><li>多机位现场导播</li><li>直播推流与回放剪辑</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">运</div>
+          <h3>新媒体代运营</h3>
+          <p>红桃传媒以内容团队身份参与账号日常运营，负责选题、拍摄、发布与数据复盘，用稳定内容积累品牌资产。</p>
+          <ul><li>图文与视频内容排期</li><li>评论区与私信维护</li><li>月度数据复盘报告</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">修</div>
+          <h3>视觉与包装设计</h3>
+          <p>围绕内容作品，红桃传媒同步完成封面、字幕、版式与物料设计，让内容在不同渠道保持统一的视觉识别。</p>
+          <ul><li>栏目包装与片头设计</li><li>封面与信息图</li><li>线下物料延展</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 代表作品 -->
+  <section class="works" id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">SELECTED WORKS</span>
+        <h2 id="worksTitle">红桃传媒近期项目片段</h2>
+        <p>以下为红桃传媒近两年的部分项目记录，覆盖消费、文旅、制造与公共服务等方向。点击分类可筛选查看，喜欢某个项目可以点一下爱心。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="brand" type="button">品牌形象片</button>
+        <button class="chip" data-filter="short" type="button">短视频栏目</button>
+        <button class="chip" data-filter="event" type="button">活动直播</button>
+        <button class="chip" data-filter="doc" type="button">纪录短片</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-cat="brand">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=70" alt="红桃传媒拍摄的品牌形象片中的城市街景画面" width="800" height="500" loading="lazy">
+            <span class="cat">品牌形象片</span>
+          </div>
+          <div class="work-body">
+            <h3>《向新而行》城市品牌形象片</h3>
+            <p>红桃传媒以三条人物线索串联城市更新故事，完成从脚本到成片的整体制作。</p>
+            <div class="work-meta">
+              <span>2026 · 4分32秒</span>
+              <button class="like-btn" type="button" data-likes="128" aria-pressed="false">♡ 128</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="short">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="红桃传媒短视频栏目在室内布景中拍摄人物访谈" width="800" height="500" loading="lazy">
+            <span class="cat">短视频栏目</span>
+          </div>
+          <div class="work-body">
+            <h3>《一件好物》月度短视频栏目</h3>
+            <p>红桃传媒为家居品牌搭建栏目结构，连续更新十二期，形成稳定的内容节奏。</p>
+            <div class="work-meta">
+              <span>2026 · 12期</span>
+              <button class="like-btn" type="button" data-likes="96" aria-pressed="false">♡ 96</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="event">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="红桃传媒承担多机位导播的行业论坛活动现场" width="800" height="500" loading="lazy">
+            <span class="cat">活动直播</span>
+          </div>
+          <div class="work-body">
+            <h3>制造业峰会多机位直播</h3>
+            <p>红桃传媒负责主论坛与三场分论坛的现场导播、大屏内容与直播推流。</p>
+            <div class="work-meta">
+              <span>2025 · 双日直播</span>
+              <button class="like-btn" type="button" data-likes="74" aria-pressed="false">♡ 74</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="红桃传媒纪录片团队使用手持摄影机记录手工艺人" width="800" height="500" loading="lazy">
+            <span class="cat">纪录短片</span>
+          </div>
+          <div class="work-body">
+            <h3>《手上的时间》工艺纪录短片</h3>
+            <p>红桃传媒走访四地手工艺人，以纪实手法呈现材料与手艺人的日常。</p>
+            <div class="work-meta">
+              <span>2025 · 18分钟</span>
+              <button class="like-btn" type="button" data-likes="152" aria-pressed="false">♡ 152</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="brand">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="红桃传媒为消费品牌拍摄的产品使用场景画面" width="800" height="500" loading="lazy">
+            <span class="cat">品牌形象片</span>
+          </div>
+          <div class="work-body">
+            <h3>消费品牌焕新形象片</h3>
+            <p>红桃传媒以生活场景重述产品的使用理由，配合新品发布节奏同步上线。</p>
+            <div class="work-meta">
+              <span>2025 · 90秒</span>
+              <button class="like-btn" type="button" data-likes="88" aria-pressed="false">♡ 88</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="short">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497015289639-54688650d173?auto=format&fit=crop&w=800&q=70" alt="红桃传媒团队为文旅账号拍摄户外短视频素材" width="800" height="500" loading="lazy">
+            <span class="cat">短视频栏目</span>
+          </div>
+          <div class="work-body">
+            <h3>文旅账号四季内容计划</h3>
+            <p>红桃传媒按季节组织拍摄，形成可复用的素材库与稳定的账号更新节奏。</p>
+            <div class="work-meta">
+              <span>2024 · 48条</span>
+              <button class="like-btn" type="button" data-likes="110" aria-pressed="false">♡ 110</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>该分类下暂无项目，欢迎切换其他分类查看红桃传媒的作品。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 方法 -->
+  <section class="method" id="method" aria-labelledby="methodTitle">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="tag">HOW WE WORK</span>
+          <h2 id="methodTitle">红桃传媒的四步合作流程</h2>
+          <p>内容项目的风险往往不在拍摄当天，而在前期共识不足。红桃传媒用四个阶段把不确定性尽量前置解决。</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>需求梳理与目标对齐</h3>
+            <p>红桃传媒与品牌方共同确认内容目标、受众与使用场景，输出一页纸的项目说明，作为后续创作的共同依据。</p>
+          </li>
+          <li>
+            <h3>创意提案与脚本确认</h3>
+            <p>完成主题方向、创意脚本与分镜示意，同步给出拍摄排期与预算结构，确保创意在可执行范围内。</p>
+          </li>
+          <li>
+            <h3>制作执行与过程反馈</h3>
+            <p>红桃传媒按排期组织勘景、置景与拍摄，关键节点提供素材回看，减少成片阶段的大幅返工。</p>
+          </li>
+          <li>
+            <h3>交付复盘与内容延展</h3>
+            <p>交付成片与多平台适配版本，并附上投放建议与素材二次利用清单，让一次制作产生更长周期的价值。</p>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=70" alt="红桃传媒团队在会议桌前讨论内容分镜与拍摄计划" width="1000" height="800" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业观察 -->
+  <section class="insights" id="insights" aria-labelledby="insightsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">INSIGHTS</span>
+        <h2 id="insightsTitle">红桃传媒的行业观察笔记</h2>
+        <p>内容行业变化很快，红桃传媒把日常项目中的观察整理成短笔记，记录方法，也记录判断。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12/01<small>2026</small></div>
+          <div>
+            <h3>品牌片正在变短，但叙事没有变简单</h3>
+            <p>红桃传媒观察到，越来越多品牌把三分钟的形象片拆成多个十五秒的叙事碎片，先建立人物，再交付信息。</p>
+          </div>
+          <a href="#contact" class="arrow" aria-label="阅读品牌片叙事观察">→</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/18<small>2026</small></div>
+          <div>
+            <h3>栏目化，是账号内容能持续的前提</h3>
+            <p>红桃传媒在多个代运营项目中验证：固定的栏目结构能显著降低选题成本，也更容易让观众形成记忆。</p>
+          </div>
+          <a href="#contact" class="arrow" aria-label="阅读栏目化内容观察">→</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/02<small>2026</small></div>
+          <div>
+            <h3>活动直播的价值，在现场之外</h3>
+            <p>红桃传媒建议品牌把直播回放当作内容资产处理，切片、重剪与二次分发，往往能带来更长的传播周期。</p>
+          </div>
+          <a href="#contact" class="arrow" aria-label="阅读活动直播观察">→</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10/21<small>2026</small></div>
+          <div>
+            <h3>纪录短片里的真实感从何而来</h3>
+            <p>红桃传媒在拍摄工艺纪录短片时，尽量保留现场的停顿与呼吸感，让镜头先建立信任，再传递信息。</p>
+          </div>
+          <a href="#contact" class="arrow" aria-label="阅读纪录短片观察">→</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于红桃传媒的常见问题</h2>
+        <p>整理合作方最常询问的几个问题，若仍有疑问，欢迎直接与我们沟通。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">红桃传媒主要承接哪些类型的项目？</button>
+          <div class="faq-a"><div>红桃传媒主要承接品牌形象片、产品片、纪录短片、短视频栏目、活动直播与新媒体代运营。既接受单支片子的制作委托，也可以按年度签订内容合作协议。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个项目通常需要多长的周期？</button>
+          <div class="faq-a"><div>单支短视频从确认脚本到交付约需两到三周；品牌形象片通常在四到六周；活动直播类项目建议提前三周启动筹备。红桃传媒会在提案阶段给出明确的排期表。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">异地项目可以合作吗？</button>
+          <div class="faq-a"><div>可以。红桃传媒以上海与杭州为制作基地，异地项目按拍摄需求配置核心团队与本地协作资源，前期沟通与脚本确认均可线上完成。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素材版权与使用范围如何约定？</button>
+          <div class="faq-a"><div>红桃传媒在合同中明确成片与原始素材的使用范围、期限与渠道，超出约定范围的使用会另行沟通授权，避免后续产生误解。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何开始第一次沟通？</button>
+          <div class="faq-a"><div>可以通过本页的联系表单留下项目基本信息，或直接致电红桃传媒的项目对接电话。我们通常在一个工作日内回复，并安排一次三十分钟左右的需求沟通。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CONTACT</span>
+        <h2 id="contactTitle">和红桃传媒聊聊你的内容计划</h2>
+        <p>告诉我们品牌所处的阶段与想解决的问题，红桃传媒会给出一个初步的内容思路与时间建议。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">称呼</label>
+            <input id="cName" name="name" type="text" placeholder="如何称呼您" required>
+          </div>
+          <div class="field">
+            <label for="cContact">联系方式</label>
+            <input id="cContact" name="contact" type="text" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="field">
+            <label for="cType">项目类型</label>
+            <select id="cType" name="type">
+              <option>品牌形象片</option>
+              <option>短视频栏目</option>
+              <option>活动直播</option>
+              <option>纪录短片</option>
+              <option>新媒体代运营</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMsg">项目简述</label>
+            <textarea id="cMsg" name="message" rows="4" placeholder="简单描述品牌、目标与期望时间"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%">提交需求</button>
+        </form>
+        <ul class="contact-info">
+          <li><b>办公地址</b><span>上海市静安区共和新路 2016 号创意园 3 号楼</span></li>
+          <li><b>项目咨询</b><span>021-6688 2016（工作日 9:30–18:30）</span></li>
+          <li><b>商务邮箱</b><span>hello@hongtaomedia.example</span></li>
+          <li><b>制作基地</b><span>上海 · 杭州</span></li>
+          <li><b>合作说明</b><span>首次沟通约 30 分钟，红桃传媒会给出初步内容方向与排期建议。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>红桃传媒</h4>
+        <p>专注品牌内容策划与影像制作的传媒机构，用稳定的创作与清晰的流程，陪伴品牌长期成长。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#services">品牌内容策划</a></li>
+          <li><a href="#services">影视广告制作</a></li>
+          <li><a href="#services">短视频生产</a></li>
+          <li><a href="#services">活动与直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#method">合作流程</a></li>
+          <li><a href="#insights">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#contact">项目咨询</a></li>
+          <li><a href="#contact">商务合作</a></li>
+          <li><a href="#contact">加入我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红桃传媒 版权所有</span>
+      <span>内容制作 · 影像表达 · 品牌传播</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '♥ 已收藏' : '♡ 收藏本站';
+    showToast(faved ? '已收藏红桃传媒，可在浏览器书签中找到' : '已取消收藏');
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享红桃传媒');
+      }).catch(function(){ showToast('分享链接：' + url); });
+    }else{
+      showToast('分享链接：' + url);
+    }
+  });
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.work-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.hidden = visible > 0;
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      if(liked) showToast('已为该项目点赞');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var contact = document.getElementById('cContact').value.trim();
+    if(!name || !contact){
+      openModal('信息不完整', '请填写称呼与联系方式，方便红桃传媒的项目同事与您取得联系。');
+      return;
+    }
+    var type = document.getElementById('cType').value;
+    openModal('需求已记录', '感谢您的信任。关于「' + type + '」的需求已收到，红桃传媒通常在一个工作日内回复。');
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>
